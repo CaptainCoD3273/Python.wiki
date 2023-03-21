@@ -1,8 +1,8 @@
-``DAY 1
+DAY 1
 
 https://cctc.cybbh.io/students/students/latest/Day_0_Setup.html#_vta_account_creation
 
-hello = "hello"
+`hello = "hello"
 is_python_awesome = True
 ***
 
