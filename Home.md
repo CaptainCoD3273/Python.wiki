@@ -4,6 +4,8 @@ https://cctc.cybbh.io/students/students/latest/Day_0_Setup.html#_vta_account_cre
 
 hello = "hello"
 is_python_awesome = True
+***
+
 days_in_python = 6
 Pie_size = 3.14
 
