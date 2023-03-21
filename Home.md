@@ -2,7 +2,9 @@ DAY 1
 
 https://cctc.cybbh.io/students/students/latest/Day_0_Setup.html#_vta_account_creation
 
-`hello = "hello"
+'''
+
+hello = "hello"
 is_python_awesome = True
 ***
 
@@ -25,4 +27,5 @@ xydiff = int(x - y)
 xyprod = int(x * y)
 xyquo = float(x / y)
 xyintquo = int(x / y)
-xymod = int(x % y)`
+xymod = int(x % y)
+'''
